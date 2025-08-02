@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/swiggyweb/static/css/main.566438b7.css",
+    "main.js": "/swiggyweb/static/js/main.a722c851.js",
+    "index.html": "/swiggyweb/index.html",
+    "main.566438b7.css.map": "/swiggyweb/static/css/main.566438b7.css.map",
+    "main.a722c851.js.map": "/swiggyweb/static/js/main.a722c851.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.566438b7.css",
+    "static/js/main.a722c851.js"
+  ]
+}
